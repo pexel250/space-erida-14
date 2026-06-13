@@ -98,7 +98,7 @@ This project is licensed under **AGPL-3.0-or-later**.
 Each file contains REUSE-compatible headers or `.license` files that may specify **dual licensing** options.
 This allows parts of the codebase to be reused under alternative licenses where applicable.
 
-Full license texts can be found in the `LICENSES/` directory.
+Full license texts can be found in `LICENSE-AGPLv3.TXT`, `LICENSE-GPLv3.TXT`, and `LICENSE-MIT.TXT`.
 
 ---
 
@@ -146,6 +146,7 @@ Changes are marked with comments around the edited lines.
 | `Nyanotrasen` | Nyanotrasen | https://github.com/Nyanotrasen/Nyanotrasen | MIT |
 | `Orion` | Orion Station | https://github.com/AtaraxiaSpaceFoundation/Orion-Station-14 | AGPL 3.0 |
 | `_White` | WhiteDream | https://github.com/WWhiteDreamProject/wwdpublic | AGPL 3.0 |
+| `_Wega` | Corvax Wega | https://github.com/wega-team/ss14-wega | GPL 3.0 |
 
 ---
 
